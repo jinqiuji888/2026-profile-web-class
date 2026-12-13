@@ -19,7 +19,7 @@ body {
   line-height: 1.7;
 }
 
-.page { /*当前页面的核心布局*/
+.page { /*当前页面的核心布局*//*.class/
   max-width: 760px; /*最大宽度*/
   margin: 40px auto; /*上下40px，左右自动居中*/
   background: var(--panel);
